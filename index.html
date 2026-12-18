@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NEXUS: more FPS, with proof it worked</title>
+<meta name="description" content="NEXUS scans your Windows PC, fixes what holds Fortnite back, and measures every change in real matches. Everything it changes can be undone.">
+<link rel="icon" href="img/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="site-head">
+  <div class="wrap">
+    <a class="brand" href="index.html"><img src="img/logo.png" alt="">NEXUS</a>
+    <nav aria-label="Main">
+      <a class="hide-sm" href="#how">How it works</a>
+      <a class="hide-sm" href="#ai">AI</a>
+      <a href="download.html">Download</a>
+      <a class="btn btn-primary btn-small" href="download.html">Get NEXUS</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="wrap">
+      <div>
+        <h1>More FPS. Proof it worked.</h1>
+        <p class="lede">NEXUS scans your Windows PC, fixes what holds Fortnite back, and measures every change in your real matches. Anything it changes, you can undo.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="download.html">Get NEXUS</a>
+          <a class="btn btn-ghost" href="#how">See how it works</a>
+        </div>
+        <p class="fine">Free for Windows PCs. The AI runs on your own Anthropic API key.</p>
+      </div>
+
+      <figure class="hud" aria-label="Frame rate on the developer's PC, first recorded match compared with the latest">
+        <div class="hud-top">
+          <div class="readout">
+            <div class="k">Average FPS</div>
+            <div class="v"><span class="count" data-from="151.6" data-to="211.6">211.6</span><small>fps</small></div>
+            <div class="was">was 151.6 · <b>+40%</b></div>
+          </div>
+          <div class="readout">
+            <div class="k">1% low FPS</div>
+            <div class="v"><span class="count" data-from="80.8" data-to="113.1">113.1</span><small>fps</small></div>
+            <div class="was">was 80.8 · <b>+40%</b></div>
+          </div>
+        </div>
+        <svg class="trace" viewBox="0 24 520 126" role="img" aria-label="Illustrative frame-rate trace: the latest match runs higher and steadier than the first">
+          <g class="grid"><line x1="0" y1="52.9" x2="520" y2="52.9"/><line x1="0" y1="124.5" x2="520" y2="124.5"/></g>
+          <text x="2" y="48">200</text><text x="2" y="120">100</text>
+          <polyline class="before" points="0,86.9 4,79.4 8,134.1 12,89.2 16,85.4 20,66.2 24,96.7 28,86.2 32,82.2 36,93.4 40,77.5 44,83.3 48,74.8 52,85.0 56,80.1 60,94.7 64,85.3 68,94.2 72,84.7 76,85.5 80,96.0 84,84.0 88,92.1 92,83.6 96,79.4 100,93.1 104,77.9 108,88.1 112,73.8 116,90.7 120,84.6 124,75.6 128,75.8 132,82.6 136,85.5 140,93.9 144,136.3 148,135.3 152,94.1 156,75.8 160,81.9 164,87.6 168,83.3 172,86.7 176,86.5 180,86.0 184,74.1 188,91.1 192,96.8 196,88.7 200,98.8 204,98.1 208,88.4 212,92.3 216,138.3 220,88.6 224,78.6 228,86.4 232,92.6 236,92.8 240,141.9 244,97.8 248,82.7 252,88.7 256,90.2 260,81.9 264,92.1 268,90.7 272,79.2 276,86.1 280,85.5 284,76.0 288,96.8 292,83.6 296,93.7 300,76.9 304,84.7 308,82.4 312,92.0 316,86.1 320,83.3 324,76.6 328,89.7 332,75.9 336,89.5 340,84.7 344,88.3 348,81.6 352,99.9 356,133.0 360,73.6 364,100.7 368,83.4 372,89.6 376,91.6 380,94.3 384,87.2 388,85.1 392,86.8 396,89.4 400,75.2 404,93.9 408,76.8 412,86.7 416,91.7 420,94.3 424,92.1 428,91.4 432,98.8 436,85.9 440,99.3 444,90.1 448,77.2 452,136.2 456,86.2 460,89.1 464,94.3 468,88.7 472,85.4 476,87.5 480,71.5 484,80.2 488,93.2 492,87.6 496,92.8 500,94.4 504,89.1 508,84.6 512,89.5 516,85.7 520,96.6"/>
+          <polyline class="after" pathLength="1" points="0,46.9 4,40.0 8,53.1 12,46.6 16,35.2 20,42.4 24,59.8 28,36.9 32,60.0 36,60.5 40,41.9 44,45.0 48,41.8 52,41.0 56,39.6 60,33.8 64,47.7 68,45.6 72,48.7 76,53.3 80,52.0 84,42.4 88,44.2 92,32.8 96,45.6 100,52.0 104,57.9 108,37.1 112,31.5 116,41.3 120,39.0 124,50.2 128,53.4 132,49.4 136,57.9 140,42.5 144,61.9 148,67.5 152,114.8 156,35.7 160,42.3 164,42.5 168,44.5 172,35.6 176,55.5 180,41.0 184,39.8 188,50.2 192,27.6 196,59.8 200,43.9 204,38.0 208,44.7 212,43.8 216,65.2 220,53.7 224,54.7 228,53.8 232,41.2 236,62.8 240,48.0 244,42.1 248,39.0 252,42.1 256,44.4 260,44.6 264,46.0 268,43.1 272,40.5 276,39.1 280,32.0 284,32.3 288,48.5 292,44.2 296,46.2 300,109.9 304,49.7 308,114.1 312,26.7 316,47.1 320,48.3 324,40.5 328,43.1 332,52.6 336,26.9 340,46.3 344,45.0 348,51.1 352,42.5 356,44.2 360,52.7 364,65.9 368,22.1 372,46.3 376,43.8 380,38.7 384,30.5 388,54.8 392,43.5 396,48.3 400,41.6 404,59.4 408,42.6 412,52.5 416,51.9 420,39.0 424,42.3 428,40.5 432,42.8 436,49.4 440,49.3 444,51.7 448,20.6 452,42.5 456,35.8 460,48.5 464,42.9 468,37.9 472,50.7 476,48.3 480,37.5 484,49.2 488,36.8 492,50.0 496,115.0 500,46.8 504,28.4 508,44.2 512,46.4 516,56.1 520,59.6"/>
+        </svg>
+        <div class="legend"><span><i style="background:#5e6390"></i>First match, Dec 16</span><span><i style="background:#22d3ee"></i>Latest match, Dec 17</span></div>
+        <figcaption class="hud-note">Real averages from the developer's own PC. The trace is an illustration. Your results depend on your hardware.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="reel" aria-label="NEXUS in 11 seconds">
+    <div class="wrap">
+      <video class="shot" src="media/hero.mp4" poster="media/hero-poster.jpg" width="1920" height="1080" muted loop playsinline preload="metadata" aria-label="Animation: a jagged first-match frame-rate line, then NEXUS scans, fixes and measures, and the average climbs from 151.6 to 211.6 FPS"></video>
+    </div>
+  </section>
+
+  <section id="how">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>Scan, fix, then measure</h2>
+        <p>Most optimizers apply a preset list and hope. NEXUS checks your PC, changes what applies to it, and keeps only what the numbers back up.</p>
+      </div>
+      <ol class="steps">
+        <li><h3>Scan</h3><p>NEXUS reads your hardware, Windows settings, drivers and Fortnite config, then explains each finding in plain words.</p></li>
+        <li><h3>Fix</h3><p>The AI applies the fixes itself, including ones that need clicking through Windows. It asks you first on anything risky.</p></li>
+        <li><h3>Measure</h3><p>Play a match before and after. NEXUS records average FPS, 1% lows and stutter spikes, and tells you if the change really helped.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap split">
+      <div>
+        <h2>Numbers, not feelings</h2>
+        <p>Every test compares real frame times from your own matches. If a change made no measurable difference, NEXUS says so.</p>
+        <ul>
+          <li><strong>Match recording:</strong> average FPS, 1% lows and stutter spikes per minute.</li>
+          <li><strong>Stress test:</strong> a 46-second CPU and GPU run with no game needed, for clean before and after numbers.</li>
+          <li><strong>AI Coach:</strong> both before-and-after tests on the developer's PC came out measurably better.</li>
+        </ul>
+      </div>
+      <div class="shot"><img src="img/benchmark.png" alt="The NEXUS benchmark page comparing two Fortnite matches" width="1300" height="840" loading="lazy"></div>
+    </div>
+  </section>
+
+  <section id="ai">
+    <div class="wrap split flip">
+      <div class="shot"><img src="img/ai-chat.png" alt="NEXUS AI chat with its permission modes" width="1300" height="840" loading="lazy"></div>
+      <div>
+        <h2>An AI that does the work</h2>
+        <p>Tell it what you want, or switch on Autopilot. It keeps fixing and testing across your matches, and undoes anything that made things worse.</p>
+        <p>You choose how much it may do on its own: approve every change, let it apply the safe ones, or go full Autopilot.</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="section-head">
+        <h2>What NEXUS won't do</h2>
+        <p>These are hard rules in the app, not settings.</p>
+      </div>
+      <dl class="rules">
+        <div><dt>Touch the game or anti-cheat</dt><dd>NEXUS never reads, changes or injects into the Fortnite process or its anti-cheat.</dd></div>
+        <div><dt>Ship placebo tweaks</dt><dd>Tweaks with no evidence behind them are left out, however popular they are.</dd></div>
+        <div><dt>Leave you stuck</dt><dd>Every change goes into History, and you can undo it from there.</dd></div>
+        <div><dt>Weaken your security</dt><dd>The one exception is Memory Integrity, which it only turns off with your OK and can turn back on.</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="section-head">
+        <h2>Free, with your own AI key</h2>
+        <p>NEXUS is free. Its AI runs on Claude: paste your own Anthropic API key and pay Anthropic directly for what you use.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="closer">
+    <div class="wrap">
+      <h2>See what your PC can really do</h2>
+      <a class="btn btn-primary" href="download.html">Get NEXUS</a>
+    </div>
+  </section>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <span>NEXUS is not made by or affiliated with Epic Games. Fortnite is a trademark of Epic Games, Inc.</span>
+    <nav aria-label="Footer"><a href="download.html">Download</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></nav>
+  </div>
+</footer>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/gsap.min.js" defer></script>
+<script defer>
+// The one load moment: the readouts count up from the first match to the latest while the cyan line draws.
+// The reel plays only while on screen, and never for people who turned motion off.
+const reel = document.querySelector(".reel video");
+if (reel && !matchMedia("(prefers-reduced-motion: reduce)").matches)
+  new IntersectionObserver(([e]) => e.isIntersecting ? reel.play().catch(() => {}) : reel.pause(), { threshold: .4 }).observe(reel);
+else if (reel) reel.controls = true;
+addEventListener("load", () => {
+  if (!window.gsap || matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  document.querySelectorAll(".count").forEach(el => {
+    const n = { v: +el.dataset.from };
+    gsap.to(n, { v: +el.dataset.to, duration: 2.4, delay: .3, ease: "power2.out", onUpdate: () => el.textContent = n.v.toFixed(1) });
+  });
+});
+</script>
+</body>
+</html>
