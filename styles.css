@@ -196,6 +196,7 @@ h1 { background: linear-gradient(100deg, var(--ink) 55%, var(--violet-soft)); -w
   .btn, .ai-choice > div, .shot { transition: translate .2s ease, box-shadow .2s ease, filter .2s ease, background-color .2s ease, opacity .7s ease; }
   .btn:hover { translate: 0 -2px; }
   .btn-primary:hover { box-shadow: 0 10px 34px rgba(139, 92, 246, .55); }
+  .reveal.shot { transition: opacity .7s ease var(--d, 0s), translate .7s cubic-bezier(.2, .7, .2, 1) var(--d, 0s), box-shadow .2s ease; }
   .shot.in:hover { translate: 0 -6px; box-shadow: 0 40px 90px rgba(0, 0, 0, .55), 0 0 40px rgba(139, 92, 246, .25); }
   .steps li::before { text-shadow: 0 0 24px rgba(167, 139, 250, .6); }
   .rules div { transition: opacity .7s ease, translate .7s ease, border-color .25s ease; }
