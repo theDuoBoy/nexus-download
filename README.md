@@ -1,2 +1,2 @@
 # nexus-download
-Download NEXUS for Windows. A license key is required.
+Download NEXUS for Windows. It is free: see the latest release.
