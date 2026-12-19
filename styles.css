@@ -102,7 +102,7 @@ figcaption {text-align:center;color:var(--dim);font-size:clamp(13px,1.08vw,19px)
 .guide span {margin-left:.3em}
 .site-foot {border-top:1px solid var(--line);color:var(--dim);font-size:clamp(14px,1vw,18px)}
 .site-foot .wrap {padding-block:2.7em;gap:2em}
-.site-foot nav {font-size:1em;color:var(--muted);gap:2em}
+.site-foot nav {font-size:1em;color:var(--muted);gap:0 2em;flex-wrap:wrap}
 /* Reading pages */
 .page {padding:calc(var(--bar) + 4vw) var(--gutter) 8vw;font-size:clamp(17px,1.3vw,22px);line-height:1.65;overflow-wrap:anywhere}
 .page .wrap {max-width:42em;margin:auto}
