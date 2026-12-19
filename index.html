@@ -6,136 +6,151 @@
 <title>NEXUS: more FPS, with proof it worked</title>
 <meta name="description" content="NEXUS scans your Windows PC, fixes what holds Fortnite back, and measures every change in real matches. Everything it changes can be undone.">
 <link rel="icon" href="img/logo.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=5">
+<link rel="preload" href="scene/scene-001.webp" as="image" fetchpriority="high">
+<link rel="stylesheet" href="styles.css?v=6">
+<script src="fx.js?v=6" defer></script>
 </head>
 <body>
 <header class="site-head">
   <div class="wrap">
-    <a class="brand" href="index.html"><img src="img/logo.png" alt="">NEXUS</a>
-    <nav aria-label="Main">
-      <a class="hide-sm" href="#how">How it works</a>
-      <a class="hide-sm" href="#ai">AI</a>
-      <a href="download.html">Download</a>
-      <a class="btn btn-primary btn-small" href="download.html">Get NEXUS</a>
+    <a class="brand" href="index.html"><img src="img/logo.png" alt="" width="64" height="64">NEXUS</a>
+    <nav class="wide" aria-label="Main">
+      <a href="#how">How it works</a>
+      <a href="#ai">AI</a>
+      <a href="download.html">Download <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M12 2v19m-8-8 8 8 8-8"/></svg></a>
     </nav>
+    <details class="menu">
+      <summary aria-label="Menu"><span></span></summary>
+      <nav aria-label="Main">
+        <a href="#how">How it works</a>
+      <a href="#ai">AI</a>
+      <a href="download.html">Download <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M12 2v19m-8-8 8 8 8-8"/></svg></a>
+      </nav>
+    </details>
   </div>
 </header>
-
 <main>
-  <section class="hero">
-    <div class="wrap">
-      <div>
-        <h1>More FPS. Proof it worked.</h1>
-        <p class="lede">NEXUS scans your Windows PC, fixes what holds Fortnite back, and measures every change in your real matches. Anything it changes, you can undo.</p>
-        <div class="hero-actions">
-          <a class="btn btn-primary" href="download.html">Get NEXUS</a>
-          <a class="btn btn-ghost" href="#how">See how it works</a>
-        </div>
-        <p class="fine">Free for Windows PCs. The AI runs on your own Anthropic API key.</p>
+  <section class="journey opening">
+    <div class="screen">
+      <div class="desk" aria-hidden="true">
+        <img src="scene/scene-001.webp" alt="" width="1600" height="900" fetchpriority="high">
+        <canvas width="1600" height="900"></canvas>
       </div>
-
-      <figure class="hud" aria-label="Frame rate on the developer's PC, first recorded match compared with the latest">
-        <div class="hud-top">
-          <div class="readout">
-            <div class="k">Average FPS</div>
-            <div class="v"><span class="count" data-from="151.6" data-to="211.6">211.6</span><small>fps</small></div>
-            <div class="was">was 151.6 · <b>+40%</b></div>
-          </div>
-          <div class="readout">
-            <div class="k">1% low FPS</div>
-            <div class="v"><span class="count" data-from="80.8" data-to="113.1">113.1</span><small>fps</small></div>
-            <div class="was">was 80.8 · <b>+40%</b></div>
-          </div>
-        </div>
-        <svg class="trace" viewBox="0 24 520 126" role="img" aria-label="Illustrative frame-rate trace: the latest match runs higher and steadier than the first">
-          <g class="grid"><line x1="0" y1="52.9" x2="520" y2="52.9"/><line x1="0" y1="124.5" x2="520" y2="124.5"/></g>
-          <text x="2" y="48">200</text><text x="2" y="120">100</text>
-          <polyline class="before" points="0,86.9 4,79.4 8,134.1 12,89.2 16,85.4 20,66.2 24,96.7 28,86.2 32,82.2 36,93.4 40,77.5 44,83.3 48,74.8 52,85.0 56,80.1 60,94.7 64,85.3 68,94.2 72,84.7 76,85.5 80,96.0 84,84.0 88,92.1 92,83.6 96,79.4 100,93.1 104,77.9 108,88.1 112,73.8 116,90.7 120,84.6 124,75.6 128,75.8 132,82.6 136,85.5 140,93.9 144,136.3 148,135.3 152,94.1 156,75.8 160,81.9 164,87.6 168,83.3 172,86.7 176,86.5 180,86.0 184,74.1 188,91.1 192,96.8 196,88.7 200,98.8 204,98.1 208,88.4 212,92.3 216,138.3 220,88.6 224,78.6 228,86.4 232,92.6 236,92.8 240,141.9 244,97.8 248,82.7 252,88.7 256,90.2 260,81.9 264,92.1 268,90.7 272,79.2 276,86.1 280,85.5 284,76.0 288,96.8 292,83.6 296,93.7 300,76.9 304,84.7 308,82.4 312,92.0 316,86.1 320,83.3 324,76.6 328,89.7 332,75.9 336,89.5 340,84.7 344,88.3 348,81.6 352,99.9 356,133.0 360,73.6 364,100.7 368,83.4 372,89.6 376,91.6 380,94.3 384,87.2 388,85.1 392,86.8 396,89.4 400,75.2 404,93.9 408,76.8 412,86.7 416,91.7 420,94.3 424,92.1 428,91.4 432,98.8 436,85.9 440,99.3 444,90.1 448,77.2 452,136.2 456,86.2 460,89.1 464,94.3 468,88.7 472,85.4 476,87.5 480,71.5 484,80.2 488,93.2 492,87.6 496,92.8 500,94.4 504,89.1 508,84.6 512,89.5 516,85.7 520,96.6"/>
-          <polyline class="after" pathLength="1" points="0,46.9 4,40.0 8,53.1 12,46.6 16,35.2 20,42.4 24,59.8 28,36.9 32,60.0 36,60.5 40,41.9 44,45.0 48,41.8 52,41.0 56,39.6 60,33.8 64,47.7 68,45.6 72,48.7 76,53.3 80,52.0 84,42.4 88,44.2 92,32.8 96,45.6 100,52.0 104,57.9 108,37.1 112,31.5 116,41.3 120,39.0 124,50.2 128,53.4 132,49.4 136,57.9 140,42.5 144,61.9 148,67.5 152,114.8 156,35.7 160,42.3 164,42.5 168,44.5 172,35.6 176,55.5 180,41.0 184,39.8 188,50.2 192,27.6 196,59.8 200,43.9 204,38.0 208,44.7 212,43.8 216,65.2 220,53.7 224,54.7 228,53.8 232,41.2 236,62.8 240,48.0 244,42.1 248,39.0 252,42.1 256,44.4 260,44.6 264,46.0 268,43.1 272,40.5 276,39.1 280,32.0 284,32.3 288,48.5 292,44.2 296,46.2 300,109.9 304,49.7 308,114.1 312,26.7 316,47.1 320,48.3 324,40.5 328,43.1 332,52.6 336,26.9 340,46.3 344,45.0 348,51.1 352,42.5 356,44.2 360,52.7 364,65.9 368,22.1 372,46.3 376,43.8 380,38.7 384,30.5 388,54.8 392,43.5 396,48.3 400,41.6 404,59.4 408,42.6 412,52.5 416,51.9 420,39.0 424,42.3 428,40.5 432,42.8 436,49.4 440,49.3 444,51.7 448,20.6 452,42.5 456,35.8 460,48.5 464,42.9 468,37.9 472,50.7 476,48.3 480,37.5 484,49.2 488,36.8 492,50.0 496,115.0 500,46.8 504,28.4 508,44.2 512,46.4 516,56.1 520,59.6"/>
-        </svg>
-        <div class="legend"><span><i style="background:#5e6390"></i>First match, Dec 16</span><span><i style="background:#22d3ee"></i>Latest match, Dec 17</span></div>
-        <figcaption class="hud-note">Real averages from the developer's own PC. The trace is an illustration. Your results depend on your hardware.</figcaption>
-      </figure>
-    </div>
-  </section>
-
-  <section class="reel" aria-label="NEXUS in 11 seconds">
-    <div class="wrap">
-      <video class="shot" src="media/hero.mp4" poster="media/hero-poster.jpg" width="1920" height="1080" muted loop playsinline preload="metadata" aria-label="Animation: a jagged first-match frame-rate line, then NEXUS scans, fixes and measures, and the average climbs from 151.6 to 211.6 FPS"></video>
-    </div>
-  </section>
-
-  <section id="how">
-    <div class="wrap">
-      <div class="section-head">
-        <h2>Scan, fix, then measure</h2>
-        <p>Most optimizers apply a preset list and hope. NEXUS checks your PC, changes what applies to it, and keeps only what the numbers back up.</p>
+      <div class="wrap copy">
+        <h1>More FPS.<br>Proof it worked.</h1>
+        <p class="lead">NEXUS scans your Windows PC, fixes what holds Fortnite back, and measures every change in real matches.</p>
+        <a class="btn" href="download.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M12 2v13m-5-5 5 5 5-5M3 15v6h18v-6"/></svg>Get NEXUS</a>
+        <p class="version">Free for Windows · v2.1.2</p>
       </div>
-      <ol class="steps">
-        <li><h3>Scan</h3><p>NEXUS reads your hardware, Windows settings, drivers and Fortnite config, then explains each finding in plain words.</p></li>
-        <li><h3>Fix</h3><p>The AI applies the fixes itself, including ones that need clicking through Windows. It asks you first on anything risky.</p></li>
-        <li><h3>Measure</h3><p>Play a match before and after. NEXUS records average FPS, 1% lows and stutter spikes, and tells you if the change really helped.</p></li>
-      </ol>
+      <a class="cue" href="#how"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M12 2v19m-8-8 8 8 8-8"/></svg>See how it works</a>
     </div>
   </section>
 
-  <section>
-    <div class="wrap split">
-      <div>
-        <h2>Numbers, not feelings</h2>
-        <p>Every test compares real frame times from your own matches. If a change made no measurable difference, NEXUS says so.</p>
-        <ul>
-          <li><strong>Match recording:</strong> average FPS, 1% lows and stutter spikes per minute.</li>
-          <li><strong>Stress test:</strong> a 46-second CPU and GPU run with no game needed, for clean before and after numbers.</li>
-          <li><strong>AI Coach:</strong> both before-and-after tests on the developer's PC came out measurably better.</li>
+  <section class="journey scan" id="how">
+    <div class="screen">
+      <div class="wrap split">
+        <div>
+          <h2>Scan your PC</h2>
+          <p>NEXUS checks your hardware, Windows settings, drivers and Fortnite config. It explains each finding in plain words.</p>
+          <ul class="checks">
+            <li>Is your CPU running at full speed?</li>
+            <li>Is your GPU slowing down from heat?</li>
+            <li>Is your Fortnite drive nearly full?</li>
+          </ul>
+        </div>
+        <figure class="benchmark">
+          <div class="crop tiles"><img src="img/benchmark.png" alt="NEXUS benchmark showing average FPS, 1% low, P99 frame time and frame-time standard deviation" width="1300" height="840"></div>
+          <div class="crop graph"><img src="img/benchmark.png" alt="Frame rate over a Fortnite match" width="1300" height="840"></div>
+          <figcaption>Match recording on the developer’s PC</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="journey fix" id="ai">
+    <div class="screen">
+      <div class="wrap split">
+        <div>
+          <h2>Choose what <br>the AI can fix</h2>
+          <p>Tell NEXUS what you want. You decide how much it can do on its own.</p>
+          <dl class="modes">
+            <div><dt>Manual</dt><dd>You approve every change.</dd></div>
+            <div><dt>Smart Auto</dt><dd>Safe fixes apply automatically. The AI asks before making other changes.</dd></div>
+            <div><dt>Full Autopilot</dt><dd>It tests fixes across matches and undoes any that make things worse. Risky changes still need your OK.</dd></div>
+          </dl>
+        </div>
+        <figure class="chat">
+          <img src="img/ai-chat.png" width="1300" height="840" alt="NEXUS AI chat with the three permission modes and Full Autopilot selected">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="journey measure" id="measure" aria-label="Match results">
+    <div class="screen">
+      <div class="wrap results">
+        <div class="metrics">
+          <div class="stat">
+            <h2>Average FPS</h2>
+            <p class="number"><span class="from">151.6 → </span><span data-start="151.6">211.6</span></p>
+          </div>
+          <div class="stat">
+            <h2>1% low FPS</h2>
+            <p class="number"><span class="from">80.8 → </span><span data-start="80.8">113.1</span></p>
+          </div>
+          <svg class="trace" viewBox="0 0 1000 170" preserveAspectRatio="none" aria-hidden="true">
+            <defs><linearGradient id="glow" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#22D3EE" stop-opacity=".18"/><stop offset="1" stop-color="#22D3EE" stop-opacity="0"/></linearGradient></defs>
+            <path fill="url(#glow)" d="M0 55L2 45L4 52L6 48L8 39L10 59L12 47L14 46L16 49L18 52L20 56L22 51L24 47L26 48L28 52L30 63L32 56L34 47L36 60L38 53L40 70L42 53L44 48L46 51L48 52L50 57L52 51L54 53L56 47L58 62L60 72L62 51L64 45L66 48L68 55L70 56L72 61L74 60L76 48L78 45L80 52L82 54L84 53L86 55L88 61L90 47L92 60L94 51L96 55L98 47L100 40L102 58L104 52L106 47L108 49L110 61L112 56L114 55L116 60L118 48L120 48L122 58L124 60L126 73L128 53L130 47L132 54L134 52L136 68L138 59L140 52L142 58L144 59L146 50L148 60L150 50L152 48L154 54L156 59L158 51L160 63L162 59L164 55L166 47L168 57L170 51L172 61L174 53L176 61L178 64L180 53L182 66L184 61L186 52L188 48L190 55L192 114L194 49L196 50L198 56L200 55L202 55L204 60L206 51L208 54L210 53L212 56L214 50L216 55L218 54L220 62L222 53L224 60L226 53L228 54L230 50L232 62L234 57L236 50L238 52L240 55L242 63L244 50L246 53L248 53L250 51L252 56L254 50L256 56L258 67L260 58L262 62L264 51L266 62L268 54L270 51L272 57L274 50L276 55L278 57L280 60L282 52L284 49L286 55L288 51L290 49L292 47L294 52L296 48L298 50L300 56L302 51L304 46L306 47L308 53L310 58L312 51L314 49L316 51L318 50L320 53L322 48L324 60L326 48L328 47L330 52L332 48L334 46L336 49L338 50L340 50L342 51L344 44L346 63L348 47L350 50L352 55L354 48L356 53L358 51L360 53L362 47L364 47L366 49L368 49L370 49L372 46L374 52L376 45L378 53L380 49L382 38L384 47L386 46L388 53L390 44L392 46L394 47L396 44L398 73L400 49L402 48L404 44L406 43L408 53L410 57L412 47L414 57L416 47L418 46L420 43L422 45L424 48L426 46L428 46L430 49L432 41L434 41L436 42L438 45L440 45L442 49L444 41L446 36L448 45L450 42L452 44L454 45L456 46L458 43L460 47L462 44L464 55L466 37L468 50L470 34L472 45L474 42L476 49L478 43L480 44L482 34L484 49L486 40L488 44L490 44L492 53L494 52L496 39L498 49L500 45L502 31L504 39L506 49L508 43L510 43L512 42L514 41L516 43L518 42L520 55L522 44L524 46L526 45L528 44L530 50L532 39L534 47L536 43L538 39L540 52L542 43L544 46L546 45L548 45L550 43L552 39L554 42L556 44L558 43L560 43L562 43L564 45L566 40L568 44L570 48L572 39L574 36L576 54L578 41L580 38L582 41L584 44L586 42L588 48L590 43L592 37L594 48L596 54L598 40L600 41L602 43L604 46L606 43L608 41L610 50L612 40L614 52L616 46L618 40L620 53L622 33L624 41L626 45L628 52L630 49L632 49L634 42L636 46L638 41L640 43L642 55L644 49L646 48L648 40L650 47L652 41L654 85L656 48L658 46L660 45L662 40L664 40L666 40L668 45L670 45L672 46L674 39L676 59L678 50L680 38L682 39L684 44L686 44L688 42L690 50L692 49L694 53L696 43L698 47L700 46L702 56L704 47L706 47L708 42L710 61L712 46L714 47L716 48L718 49L720 41L722 47L724 49L726 52L728 45L730 47L732 57L734 52L736 54L738 56L740 55L742 48L744 45L746 52L748 48L750 52L752 49L754 45L756 48L758 45L760 47L762 57L764 62L766 47L768 64L770 54L772 57L774 53L776 52L778 54L780 56L782 52L784 44L786 60L788 57L790 53L792 53L794 49L796 55L798 55L800 54L802 56L804 56L806 50L808 52L810 53L812 46L814 49L816 59L818 50L820 55L822 54L824 48L826 55L828 49L830 53L832 59L834 70L836 56L838 46L840 59L842 54L844 53L846 56L848 54L850 52L852 65L854 49L856 55L858 59L860 52L862 48L864 58L866 59L868 50L870 61L872 59L874 58L876 61L878 54L880 47L882 59L884 59L886 51L888 55L890 53L892 52L894 63L896 60L898 57L900 142L902 52L904 59L906 55L908 54L910 53L912 62L914 68L916 58L918 56L920 55L922 51L924 68L926 54L928 59L930 54L932 52L934 61L936 54L938 48L940 49L942 57L944 55L946 53L948 65L950 51L952 65L954 65L956 50L958 55L960 53L962 56L964 52L966 46L968 51L970 48L972 53L974 54L976 53L978 56L980 53L982 55L984 50L986 48L988 56L990 61L992 49L994 54L996 53L998 55L1000 52 L1000 170H0Z"/>
+            <path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M0 55L2 45L4 52L6 48L8 39L10 59L12 47L14 46L16 49L18 52L20 56L22 51L24 47L26 48L28 52L30 63L32 56L34 47L36 60L38 53L40 70L42 53L44 48L46 51L48 52L50 57L52 51L54 53L56 47L58 62L60 72L62 51L64 45L66 48L68 55L70 56L72 61L74 60L76 48L78 45L80 52L82 54L84 53L86 55L88 61L90 47L92 60L94 51L96 55L98 47L100 40L102 58L104 52L106 47L108 49L110 61L112 56L114 55L116 60L118 48L120 48L122 58L124 60L126 73L128 53L130 47L132 54L134 52L136 68L138 59L140 52L142 58L144 59L146 50L148 60L150 50L152 48L154 54L156 59L158 51L160 63L162 59L164 55L166 47L168 57L170 51L172 61L174 53L176 61L178 64L180 53L182 66L184 61L186 52L188 48L190 55L192 114L194 49L196 50L198 56L200 55L202 55L204 60L206 51L208 54L210 53L212 56L214 50L216 55L218 54L220 62L222 53L224 60L226 53L228 54L230 50L232 62L234 57L236 50L238 52L240 55L242 63L244 50L246 53L248 53L250 51L252 56L254 50L256 56L258 67L260 58L262 62L264 51L266 62L268 54L270 51L272 57L274 50L276 55L278 57L280 60L282 52L284 49L286 55L288 51L290 49L292 47L294 52L296 48L298 50L300 56L302 51L304 46L306 47L308 53L310 58L312 51L314 49L316 51L318 50L320 53L322 48L324 60L326 48L328 47L330 52L332 48L334 46L336 49L338 50L340 50L342 51L344 44L346 63L348 47L350 50L352 55L354 48L356 53L358 51L360 53L362 47L364 47L366 49L368 49L370 49L372 46L374 52L376 45L378 53L380 49L382 38L384 47L386 46L388 53L390 44L392 46L394 47L396 44L398 73L400 49L402 48L404 44L406 43L408 53L410 57L412 47L414 57L416 47L418 46L420 43L422 45L424 48L426 46L428 46L430 49L432 41L434 41L436 42L438 45L440 45L442 49L444 41L446 36L448 45L450 42L452 44L454 45L456 46L458 43L460 47L462 44L464 55L466 37L468 50L470 34L472 45L474 42L476 49L478 43L480 44L482 34L484 49L486 40L488 44L490 44L492 53L494 52L496 39L498 49L500 45L502 31L504 39L506 49L508 43L510 43L512 42L514 41L516 43L518 42L520 55L522 44L524 46L526 45L528 44L530 50L532 39L534 47L536 43L538 39L540 52L542 43L544 46L546 45L548 45L550 43L552 39L554 42L556 44L558 43L560 43L562 43L564 45L566 40L568 44L570 48L572 39L574 36L576 54L578 41L580 38L582 41L584 44L586 42L588 48L590 43L592 37L594 48L596 54L598 40L600 41L602 43L604 46L606 43L608 41L610 50L612 40L614 52L616 46L618 40L620 53L622 33L624 41L626 45L628 52L630 49L632 49L634 42L636 46L638 41L640 43L642 55L644 49L646 48L648 40L650 47L652 41L654 85L656 48L658 46L660 45L662 40L664 40L666 40L668 45L670 45L672 46L674 39L676 59L678 50L680 38L682 39L684 44L686 44L688 42L690 50L692 49L694 53L696 43L698 47L700 46L702 56L704 47L706 47L708 42L710 61L712 46L714 47L716 48L718 49L720 41L722 47L724 49L726 52L728 45L730 47L732 57L734 52L736 54L738 56L740 55L742 48L744 45L746 52L748 48L750 52L752 49L754 45L756 48L758 45L760 47L762 57L764 62L766 47L768 64L770 54L772 57L774 53L776 52L778 54L780 56L782 52L784 44L786 60L788 57L790 53L792 53L794 49L796 55L798 55L800 54L802 56L804 56L806 50L808 52L810 53L812 46L814 49L816 59L818 50L820 55L822 54L824 48L826 55L828 49L830 53L832 59L834 70L836 56L838 46L840 59L842 54L844 53L846 56L848 54L850 52L852 65L854 49L856 55L858 59L860 52L862 48L864 58L866 59L868 50L870 61L872 59L874 58L876 61L878 54L880 47L882 59L884 59L886 51L888 55L890 53L892 52L894 63L896 60L898 57L900 142L902 52L904 59L906 55L908 54L910 53L912 62L914 68L916 58L918 56L920 55L922 51L924 68L926 54L928 59L930 54L932 52L934 61L936 54L938 48L940 49L942 57L944 55L946 53L948 65L950 51L952 65L954 65L956 50L958 55L960 53L962 56L964 52L966 46L968 51L970 48L972 53L974 54L976 53L978 56L980 53L982 55L984 50L986 48L988 56L990 61L992 49L994 54L996 53L998 55L1000 52"/>
+          </svg>
+        </div>
+        <p class="note">Real averages from the developer’s own PC. The trace is an illustration. Your results depend on your hardware.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="journey limits" id="rules">
+    <div class="screen">
+      <div class="wrap split">
+        <div>
+          <h2>What NEXUS<br>won’t do</h2>
+          <p>These are hard rules in the app, not settings.</p>
+        </div>
+        <ul class="rules">
+          <li>Touch the game or anti-cheat</li>
+          <li>Ship placebo tweaks</li>
+          <li>Leave you stuck</li>
+          <li>Weaken your security
+            <p>The one exception is Memory Integrity, which it only turns off with your OK and can turn back on.</p>
+          </li>
         </ul>
       </div>
-      <div class="shot"><img src="img/benchmark.png" alt="The NEXUS benchmark page comparing two Fortnite matches" width="1300" height="840" loading="lazy"></div>
     </div>
   </section>
 
-  <section id="ai">
-    <div class="wrap split flip">
-      <div class="shot"><img src="img/ai-chat.png" alt="NEXUS AI chat with its permission modes" width="1300" height="840" loading="lazy"></div>
+  <section class="screen key">
+    <div class="wrap split">
+      <h2>Free, with your<br>own AI key</h2>
       <div>
-        <h2>An AI that does the work</h2>
-        <p>Tell it what you want, or switch on Autopilot. It keeps fixing and testing across your matches, and undoes anything that made things worse.</p>
-        <p>You choose how much it may do on its own: approve every change, let it apply the safe ones, or go full Autopilot.</p>
+        <p>NEXUS is free. You can scan, apply fixes, record matches and undo changes in History without a key.</p>
+        <p>For AI, add your own Anthropic API key. You pay Anthropic directly for what you use.</p>
+        <a class="guide" href="api-key.html">How to get a key <span aria-hidden="true">→</span></a>
       </div>
     </div>
   </section>
 
-  <section>
-    <div class="wrap">
-      <div class="section-head">
-        <h2>What NEXUS won't do</h2>
-        <p>These are hard rules in the app, not settings.</p>
+  <section class="journey closing">
+    <div class="screen">
+      <div class="desk" aria-hidden="true">
+        <img src="scene/scene-001.webp" alt="" width="1600" height="900" fetchpriority="high">
+        <canvas width="1600" height="900"></canvas>
       </div>
-      <dl class="rules">
-        <div><dt>Touch the game or anti-cheat</dt><dd>NEXUS never reads, changes or injects into the Fortnite process or its anti-cheat.</dd></div>
-        <div><dt>Ship placebo tweaks</dt><dd>Tweaks with no evidence behind them are left out, however popular they are.</dd></div>
-        <div><dt>Leave you stuck</dt><dd>Every change goes into History, and you can undo it from there.</dd></div>
-        <div><dt>Weaken your security</dt><dd>The one exception is Memory Integrity, which it only turns off with your OK and can turn back on.</dd></div>
-      </dl>
-    </div>
-  </section>
-
-  <section>
-    <div class="wrap">
-      <div class="section-head">
-        <h2>Free, with your own AI key</h2>
-        <p>NEXUS is free. Its AI runs on Claude: paste your own Anthropic API key and pay Anthropic directly for what you use. <a href="api-key.html">How to get a key</a></p>
+      <div class="wrap copy">
+        <h2>See what your<br>PC can really do</h2>
+        <p class="lead">Play a match before and after. Compare average FPS, 1% lows and stutter spikes. You can undo any change in History.</p>
+        <a class="btn" href="download.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M12 2v13m-5-5 5 5 5-5M3 15v6h18v-6"/></svg>Get NEXUS</a>
+        <p class="version">Free for Windows · v2.1.2</p>
       </div>
-    </div>
-  </section>
-
-  <section class="closer">
-    <div class="wrap">
-      <h2>See what your PC can really do</h2>
-      <a class="btn btn-primary" href="download.html">Get NEXUS</a>
     </div>
   </section>
 </main>
@@ -146,22 +161,6 @@
     <nav aria-label="Footer"><a href="download.html">Download</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></nav>
   </div>
 </footer>
-<script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/gsap.min.js" defer></script>
-<script defer>
-// The one load moment: the readouts count up from the first match to the latest while the cyan line draws.
-// The reel plays only while on screen, and never for people who turned motion off.
-const reel = document.querySelector(".reel video");
-if (reel && !matchMedia("(prefers-reduced-motion: reduce)").matches)
-  new IntersectionObserver(([e]) => e.isIntersecting ? reel.play().catch(() => {}) : reel.pause(), { threshold: .4 }).observe(reel);
-else if (reel) reel.controls = true;
-addEventListener("load", () => {
-  if (!window.gsap || matchMedia("(prefers-reduced-motion: reduce)").matches) return;
-  document.querySelectorAll(".count").forEach(el => {
-    const n = { v: +el.dataset.from };
-    gsap.to(n, { v: +el.dataset.to, duration: 2.4, delay: .3, ease: "power2.out", onUpdate: () => el.textContent = n.v.toFixed(1) });
-  });
-});
-</script>
-<script src="fx.js" defer></script>
 </body>
 </html>
+
