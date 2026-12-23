@@ -5,9 +5,13 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Download NEXUS, a free Fortnite optimizer for PC</title>
 <meta name="description" content="Download NEXUS for Windows. One free file, nothing to install. Scan your PC, fix what holds Fortnite back and compare your FPS before and after.">
+<meta name="theme-color" content="#07081a">
+<meta property="og:title" content="Download NEXUS, a free Fortnite optimizer for PC">
+<meta property="og:description" content="Download NEXUS for Windows. One free file, nothing to install. Scan your PC, fix what holds Fortnite back and compare your FPS before and after.">
+<meta property="og:image" content="https://theduoboy.github.io/nexus-download/shots/share.jpg">
 <link rel="icon" href="img/logo.png">
-<link rel="stylesheet" href="styles.css?v=7">
-<script src="fx.js?v=6" defer></script>
+<link rel="stylesheet" href="styles.css?v=8">
+<script src="fx.js?v=8" defer></script>
 </head>
 <body>
 <header class="site-head">
@@ -15,15 +19,17 @@
     <a class="brand" href="index.html"><img src="img/logo.png" alt="" width="64" height="64">NEXUS</a>
     <nav class="wide" aria-label="Main">
       <a href="index.html#how">How it works</a>
-      <a href="index.html#ai">AI</a>
-      <a href="download.html" aria-current="page">Download <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M12 2v19m-8-8 8 8 8-8"/></svg></a>
+      <a href="index.html#undo">Undo</a>
+      <a href="index.html#faq">Questions</a>
+      <a class="go" href="download.html">Download</a>
     </nav>
     <details class="menu">
       <summary aria-label="Menu"><span></span></summary>
       <nav aria-label="Main">
         <a href="index.html#how">How it works</a>
-      <a href="index.html#ai">AI</a>
-      <a href="download.html" aria-current="page">Download <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M12 2v19m-8-8 8 8 8-8"/></svg></a>
+        <a href="index.html#undo">Undo</a>
+        <a href="index.html#faq">Questions</a>
+        <a href="download.html">Download</a>
       </nav>
     </details>
   </div>
@@ -35,18 +41,24 @@
     <div class="offer">
       <h2>NEXUS for Windows</h2>
       <p>One file, nothing to install. Run it as administrator so its fixes can apply.</p>
-      <a class="btn btn-primary" href="https://github.com/theDuoBoy/nexus-download/releases/latest/download/NexusOptimizer.exe"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M12 2v13m-5-5 5 5 5-5M3 15v6h18v-6"/></svg>Download NexusOptimizer.exe</a>
-      <p class="fine">Version 2.1.9 · 172 MB</p>
+      <div class="actions" data-phone hidden>
+        <button class="btn send" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M12 15V3m-5 5 5-5 5 5M5 12v8h14v-8"/></svg>Send the link to my PC</button>
+        <p class="told" role="status"></p>
+        <p class="fine">NEXUS runs on Windows, so open this page on your PC.</p>
+      </div>
+      <a class="btn btn-primary" data-pc href="https://github.com/theDuoBoy/nexus-download/releases/latest/download/NexusOptimizer.exe"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M12 2v13m-5-5 5 5 5-5M3 15v6h18v-6"/></svg>Download NexusOptimizer.exe</a>
+      <p class="fine" data-phone hidden><a href="https://github.com/theDuoBoy/nexus-download/releases/latest/download/NexusOptimizer.exe">Download the .exe here anyway</a></p>
+      <p class="fine">Version 2.2.0 · 183 MB</p>
     </div>
     <h2>Windows may warn you</h2>
     <p>New apps that aren't widely downloaded yet can trigger a SmartScreen warning. If it appears, choose "More info" and then "Run anyway". Only do this for a file you downloaded from this site.</p>
     <h2>Getting started</h2>
     <ol>
       <li>Run NEXUS.</li>
-      <li>Add your Anthropic API key in Settings to turn on the AI. <a href="api-key.html">How to get a key</a></li>
-      <li>Play one Fortnite match with NEXUS open. This records your starting FPS and unlocks fixes and the AI.</li>
-      <li>Let the AI apply fixes or pick them yourself.</li>
+      <li>Play one Fortnite match with NEXUS open. This records your starting FPS and unlocks the fixes.</li>
+      <li>Press Optimize now, or pick the fixes yourself.</li>
       <li>Play another match to see what changed.</li>
+      <li>Optional: add your Anthropic API key in Settings for the Claude AI. <a href="api-key.html">How to get a key</a></li>
     </ol>
   </div>
 </main>
