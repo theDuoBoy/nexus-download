@@ -40,19 +40,19 @@
     <h1>Privacy policy</h1>
     <p class="legal-note">Last updated December 23, 2026.</p>
     <h2>What stays on your PC</h2>
-    <p>Your scans, match recordings, benchmark results, change history, settings and the AI's notes are stored in a folder on your own PC. Your Anthropic API key is stored there too, encrypted with Windows' own protection.</p>
+    <p>Your scans, match recordings, benchmark results, change history, settings and the AI's notes are stored on your own PC, in two folders: <strong>%LocalAppData%\NexusOptimizer</strong> and, for history and undo, <strong>%ProgramData%\NEXUS</strong>. Your Anthropic API key is stored in the first one, encrypted with Windows' own protection.</p>
     <h2>What NEXUS sends, and to whom</h2>
     <ul>
       <li><strong>Anthropic (the AI):</strong> when you use the AI, your messages and the PC details it needs to help (hardware, settings, scan results, screenshots when screen control is on) go to Anthropic, using your API key. Anthropic's own privacy policy covers that data.</li>
-      <li><strong>Anonymous results (optional):</strong> sharing is on unless you turn it off in Settings. NEXUS sends the FPS numbers from your first recorded match and from later tests to our database, with your CPU and GPU model, RAM size, Windows build and which fixes were tried. It also sends short notes the AI writes about which optimizations helped. Names, file paths, emails and links are removed first.</li>
+      <li><strong>Anonymous results (optional):</strong> sharing is on unless you turn it off. You see the switch at the first start, before anything is sent, and later in Settings. NEXUS sends each of these to our database once: that it was installed or updated, the FPS of your first recorded match, what you tested with the FPS, stutter and length of the matches before and after, fixes or undos that failed (with the type of error), and what makes the game stutter. With them go your CPU and GPU model, RAM size, Windows build, graphics driver version, whether it is a laptop and the NEXUS version. If you use an API key, the AI can also send short notes about what helped. Names, file paths, emails and links are removed from those first. Nothing is sent during a match.</li>
       <li><strong>GitHub (updates):</strong> NEXUS asks GitHub for the newest version when it starts and every few hours while it is open. GitHub sees your IP address, like any website. No PC details are sent.</li>
-      <li><strong>Ping tests:</strong> scans and the live view ping Cloudflare (1.1.1.1), which sees your IP address like any website.</li>
+      <li><strong>Driver check and ping:</strong> the NVIDIA driver check sends your graphics card model and Windows version to NVIDIA. Ping tests go to Cloudflare (1.1.1.1) and Epic's ping servers. They see your IP address, like any website.</li>
     </ul>
     <h2>What we never collect</h2>
     <p>Your name, your Windows user or PC name, your files, your API key, or anything from the Fortnite process.</p>
     <h2>Your choices</h2>
-    <p>You can turn off anonymous sharing, delete NEXUS's folder to remove what it stored, and contact us to ask about the shared results.</p>
-    <p>Undo your changes in History before you delete the folder. Without it NEXUS can't put old values back.</p>
+    <p>You can turn off anonymous sharing, delete both folders to remove what NEXUS stored, and contact us to ask about the shared results.</p>
+    <p>Undo your changes in History before you delete the folders. Without them NEXUS can't put old values back.</p>
     <h2>Contact</h2>
     <p><a href="mailto:nexusoptimizer.help@gmail.com">nexusoptimizer.help@gmail.com</a></p>
   </div>
