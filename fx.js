@@ -34,12 +34,8 @@ if ('IntersectionObserver' in window) {
     }
   }, {rootMargin: '0px 0px -8% 0px'});
   parts.forEach(x => watch.observe(x));
-  // What repeats rests while nobody can see it
-  const live = new IntersectionObserver(list => list.forEach(x => x.target.classList.toggle('on-screen', x.isIntersecting)));
-  document.querySelectorAll('.live').forEach(x => live.observe(x));
 } else {
   parts.forEach(x => x.classList.add('seen'));
-  document.querySelectorAll('.live').forEach(x => x.classList.add('on-screen'));
 }
 
 const wait = ms => new Promise(done => setTimeout(done, calm ? 0 : ms));

@@ -100,7 +100,6 @@ section{padding:64px 0}
 .ui b{display:block;font-weight:600;font-size:16px;line-height:1.3}
 .ui small{display:block;color:var(--dim);font-size:14px;line-height:1.4;margin-top:3px}
 .ui svg{width:22px;height:22px;color:var(--green)}
-.ui .look{color:#8fa2ff}
 .nums{display:grid;grid-template-columns:1fr 1fr;gap:12px;padding:16px 14px}
 .nums p{font-size:14px;color:var(--dim)}
 .nums strong{display:block;white-space:nowrap;font-size:clamp(20px,6vw,28px);line-height:1.15;letter-spacing:-.03em;color:#fff}
@@ -178,8 +177,6 @@ section{padding:64px 0}
 /* Movement. Only transform and opacity in anything that repeats, so the graphics chip does it and scrolling stays smooth. */
 .hero,.end{position:relative;overflow:clip}
 .hero>.wrap{position:relative}
-.shards{position:absolute;inset:0;pointer-events:none}
-.shards i{position:absolute;display:block;background:linear-gradient(135deg,#a9c4ff,#6f56e8 38%,#2b2f86 70%,#8a6bff);opacity:.8}
 .btn{position:relative;overflow:hidden}
 .result{position:relative;overflow:hidden}
 .result .undo{width:100%}
@@ -187,54 +184,28 @@ section{padding:64px 0}
 .result .undo:active svg{transform:rotate(-180deg)}
 .result.back{border-color:#2d7d55}
 .result.back h3{color:var(--green)}
-.bar{display:none}
 @media (prefers-reduced-motion:no-preference){
   /* The first screen builds itself */
-  .w{display:inline-block;animation:word .6s calc(var(--i)*70ms) cubic-bezier(.2,.9,.25,1.15) backwards}
-  @keyframes word{from{opacity:0;transform:translateY(.55em) rotate(4deg) scale(.92)}}
-  .hero .lead,.hero .actions{animation:rise .6s .38s ease-out backwards}
-  .hero .actions{animation-delay:.48s}
+  .hero h1,.hero .lead,.hero .actions{animation:rise .5s ease-out backwards}
+  .hero .lead{animation-delay:.08s}
+  .hero .actions{animation-delay:.16s}
   @keyframes rise{from{opacity:0;transform:translateY(20px)}}
   .app-card{animation:land .8s .3s cubic-bezier(.2,.9,.25,1.05) backwards}
   .shot img{animation:tilt 1.1s .2s cubic-bezier(.2,.8,.2,1) backwards}
-  @keyframes land{from{opacity:0;transform:translateY(60px) scale(.88)}}
-  @keyframes tilt{from{opacity:0;transform:perspective(1200px) translateX(120px) rotateY(-28deg) rotateX(8deg)}}
+  @keyframes land{from{opacity:0;transform:translateY(24px)}}
+  @keyframes tilt{from{opacity:0;transform:translateY(24px)}}
   .ring .on{animation:pop .45s calc(.75s + var(--k)*90ms) cubic-bezier(.3,1.6,.5,1) backwards}
   .ring .on.new{animation-delay:0s}
   @keyframes pop{from{opacity:0;stroke-width:24}}
-  /* Glass from the video: flies out of the card, then floats */
-  .shards i{animation:burst 1.1s .35s cubic-bezier(.1,.8,.2,1) backwards,float var(--t) 1.45s ease-in-out infinite alternate}
-  @keyframes burst{from{opacity:0;transform:translate(var(--x),var(--y)) rotate(var(--r)) scale(.2)}}
-  @keyframes float{to{transform:translateY(-26px) rotate(38deg)}}
-  .live:not(.on-screen) i,.live:not(.on-screen) .btn::after,.end:not(.on-screen) img{animation-play-state:paused}
-  .live .btn:not(.quiet)::after{content:"";position:absolute;inset:0;background:linear-gradient(100deg,transparent 40%,#ffffff55 50%,transparent 60%);animation:shine 4.5s 1.6s ease-in-out infinite backwards;pointer-events:none}
-  @keyframes shine{0%{transform:translateX(-100%)}28%,100%{transform:translateX(100%)}}
   /* Cards come up as you reach them. They are never invisible, so a fast swipe shows no holes. */
-  .js .in{transform:translateY(44px) scale(.95)}
-  .js .in.seen{transform:none;transition:transform .65s cubic-bezier(.2,.9,.25,1.12)}
-  .js .in .ui:not(.scan) svg{transform:scale(0)}
-  .js .in.seen .ui:not(.scan) svg{transform:none;transition:transform .4s cubic-bezier(.3,1.8,.5,1)}
-  .js .in.seen .ui li:nth-child(1) svg{transition-delay:.25s}
-  .js .in.seen .ui li:nth-child(2) svg{transition-delay:.45s}
-  .js .in.seen .ui li:nth-child(3) svg{transition-delay:.65s}
-  .scan{position:relative;overflow:hidden}
-  .js .seen .scan::after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 62%,#5f7dff40 98%,#a9b8ff 99%);transform:translateY(-101%);animation:sweep 1.5s .3s ease-in-out 3}
-  @keyframes sweep{to{transform:translateY(101%)}}
-  .play span{animation:beat 2.2s ease-in-out infinite}
-  @keyframes beat{50%{transform:scale(1.07)}}
+  .js .in{transform:translateY(20px)}
+  .js .in.seen{transform:none;transition:transform .5s ease-out}
   /* Undo rewinds the card like the video does */
   .result.rewind{animation:tape .75s steps(9)}
   .result.rewind::after{content:"◀◀";position:absolute;inset:0;display:grid;place-items:center;font-size:54px;letter-spacing:-.1em;color:#fff;background:repeating-linear-gradient(#0b0d24b8 0 3px,#2a2f6ab8 3px 5px)}
   @keyframes tape{0%,100%{transform:none}15%{transform:translateX(-9px) skewX(5deg)}30%{transform:translateX(7px) skewX(-7deg)}45%{transform:translateX(-5px) skewX(9deg)}60%{transform:translateX(9px) skewX(-4deg)}80%{transform:translateX(-4px) skewX(3deg)}}
   .result.jolt,.app-card.jolt{animation:jolt .5s cubic-bezier(.3,1.6,.5,1)}
   @keyframes jolt{40%{transform:scale(1.035)}}
-  .end img{animation:sway 5s ease-in-out infinite alternate}
-  @keyframes sway{from{transform:perspective(500px) rotateY(-32deg) translateY(6px)}to{transform:perspective(500px) rotateY(32deg) translateY(-8px)}}
-  /* Tied to scrolling by the browser itself, without a script. Older browsers just leave it out. */
-  @supports (animation-timeline:scroll()){
-    .bar{display:block;position:absolute;left:0;right:0;bottom:-2px;height:3px;background:linear-gradient(90deg,var(--blue),var(--violet));transform-origin:0 0;animation:fill linear both;animation-timeline:scroll(root)}
-    @keyframes fill{from{transform:scaleX(0)}to{transform:none}}
-  }
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 
